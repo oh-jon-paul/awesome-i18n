@@ -142,6 +142,7 @@
 - (JS) [fitlocale](https://melliforge.github.io/fitlocale/) - playwright checks: truncated text, raw keys, pseudo-locales, rtl bugs
 - (JS) [arabic-core](https://github.com/getkirnu/arabic-core) - grammatical arabic number-to-words, currency amounts in words, hijri dates, zero deps
 - (JS) [zhtw-guard](https://github.com/zzoraemon043/zhtw-guard) - flags simplified characters, mainland terms and mojibake in traditional chinese (taiwan) text
+- (JS) [hangul-lint](https://github.com/yeogreenji/hangul-lint) - flags korean particle (josa) errors after placeholders, mixed speech levels and misspellings
 - (JS) [Hreflang Cluster Auditor](https://github.com/edilec/hreflang-cluster-auditor) - verifies hreflang links
 - (Rust) [chislo](https://github.com/rekurt/chislo) - russian number-to-words with gender, currency and date formatting
 - (Go) [go-propisyu](https://github.com/rekurt/go-propisyu) - russian number-to-words and currency formatting with grammatical declension
