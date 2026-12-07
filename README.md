@@ -146,6 +146,7 @@
 - (Rust) [chislo](https://github.com/rekurt/chislo) - russian number-to-words with gender, currency and date formatting
 - (Go) [go-propisyu](https://github.com/rekurt/go-propisyu) - russian number-to-words and currency formatting with grammatical declension
 - (JSON) [Hosted for world data](https://simplelocalize.io/data/) - hosted and free list of languages, countries, flags, and timezones in json
+- (Web) [tooldeck i18n checker](https://raiden-171.github.io/tooldeck/i18n-key-checker/) - compare locale files for missing keys and placeholder mismatches in the browser
 
 
 ## Apps and extensions for translation management
