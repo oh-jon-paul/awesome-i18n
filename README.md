@@ -193,6 +193,7 @@
 - [AppStore Localizer](https://simplelocalize.io/tools/app-store-localizer/) - free tool to translate AppStore listings
 - [Google Play Store Localizer](https://simplelocalize.io/tools/google-play-localizer/) - free tool to translate Google Play listings
 - [Store Localizer](https://asolocalization.com) - paid tool to localize mobile store listings
+- [storelingo](https://github.com/Alisher23/storelingo) - open-source cli that translates app store and google play listings with an llm within store limits
 
 
 ## 📚 Resources
