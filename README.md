@@ -174,6 +174,7 @@
 - [Fink](https://inlang.com/m/tdozzpar/app-inlang-editor) - git-based editor in the browser that connects to your repo
 - [i18n-convert](https://github.com/i18n-agent/i18n-convert) - cli that losslessly converts between i18n file formats
 - [XLIFF Word Counter](https://nextgenailearning.com/tools/xliff-word-counter) - counts translatable words in XLIFF, minus locked units and repeats
+- [Kit](https://kit.chcbz.net/tools/xliff20-segment-inline-code-review/) - compares XLIFF 2.0 inline codes locally
 - [enum-plus](https://github.com/shijistar/enum-plus) - localized labels, badges and dropdowns straight from your enums React + Vue
 
 
