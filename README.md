@@ -123,6 +123,7 @@
 - [Python-i18n](https://pypi.org/project/python-i18n/) - internationalization package
 - [deep-translator](https://github.com/nidhaloff/deep-translator) - library to translate between different languages in a simple way using multiple translators
 - [Languages](https://github.com/jnehring/languages-of-the-world) - ISO-639 codes, endonyms, scripts and official languages per country for 7,900+ languages
+- [LokaRPG](https://github.com/isyanpcr/LokaRPG) - free EN-to-ID RPG Maker MV translator with escape-code shielding
 
 ### Jekyll
 
