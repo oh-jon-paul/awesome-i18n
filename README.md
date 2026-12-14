@@ -151,7 +151,6 @@
 
 - (freemium) [POEditor](https://poeditor.com) - tool for managing PO language files
 - (freemium) [SimpleLocalize.io](https://simplelocalize.io) - dead simple app for managing translations and markdowns
-- (AI Slop) [Dire](https://github.com/juliandreas/dire-cli) - cli that processes missing translations in JSON files using AI
 - [IntelliJ plugin for extracting i18n keys](https://github.com/nyavro/i18nPlugin) - IntelliJ IDEA plugin for extracting i18n keys
 - [Copy Translator](https://github.com/CopyTranslator/CopyTranslator) - cross-platform app that automatically translate texts when copied
 - [Argos Translate](https://github.com/argosopentech/argos-translate) - open source offline translation app based on OpenNMT
