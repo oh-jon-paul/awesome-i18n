@@ -169,6 +169,7 @@
 - [LRM](https://github.com/nickprotop/LocalizationManager) - cross-platform CLI for managing JSON (i18next compatible) and .resx localization files
 - [Fink](https://fink.inlang.com/) - git-based editor in the browser that connects to your repo
 - [i18n-convert](https://github.com/i18n-agent/i18n-convert) - cli that losslessly converts between i18n file formats
+- [Kit](https://kit.chcbz.net/tools/xliff20-segment-inline-code-review/) - compares XLIFF 2.0 inline codes locally
 - [enum-plus](https://github.com/shijistar/enum-plus) - localized labels, badges and dropdowns straight from your enums React + Vue
 
 - (archived) [Crow Translate](https://github.com/crow-translate/crow-translate) - lightweight desktop translator
