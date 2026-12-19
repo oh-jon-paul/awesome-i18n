@@ -131,6 +131,7 @@
 
 ## 📅 Utilities
 
+- (JS) [Wraith](https://github.com/Colton-Cogg-1999/WraithMCP) - local MCP checks for placeholders and plurals
 - (JS) [Luxon](https://moment.github.io/luxon/) - powerful, modern, and friendly wrapper for JavaScript dates and times (replaces momentjs)
 - (JS) [date-fns](https://date-fns.org) - JavaScript library for dates
 - (JS) [google/libphonenumber](https://github.com/google/libphonenumber) - parsing, formatting, and validating phone numbers (Java, C++, JavaScript) 
