@@ -190,6 +190,7 @@
 - [AppStore Localizer](https://simplelocalize.io/tools/app-store-localizer/) - free tool to translate AppStore listings
 - [Google Play Store Localizer](https://simplelocalize.io/tools/google-play-localizer/) - free tool to translate Google Play listings
 - (paid) [Store Localizer](https://asolocalization.com) - tool to localize mobile store listings
+- [Faber](https://faberlang.org) - programming language where the same source code reads in 14 human languages
 
 
 ## 📚 Resources
