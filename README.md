@@ -166,6 +166,7 @@
 - [Sherlock](https://inlang.com/m/r7kp499g/app-inlang-ideExtension) - VS Code extension for i18n
 - [OmegaT](https://omegat.org) - free translation memory application that works on all popular operating systems
 - [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) - self-hosted web application to translate texts
+- [LocPreflight Lite](https://github.com/huangtools/locpreflight-lite) - offline godot csv checker, zh-tw traps
 - [LRM](https://github.com/nickprotop/LocalizationManager) - cross-platform CLI for managing JSON (i18next compatible) and .resx localization files
 - [Fink](https://fink.inlang.com/) - git-based editor in the browser that connects to your repo
 - [i18n-convert](https://github.com/i18n-agent/i18n-convert) - cli that losslessly converts between i18n file formats
