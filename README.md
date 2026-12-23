@@ -159,6 +159,7 @@
 - (AI Slop) [ai-i18n](https://github.com/i18n-actions/ai-i18n) - GitHub Action that translates i18n files (XLIFF, JSON) using LLM providers
 - [japan-ux-copy](https://github.com/create-aquarius/japan-ux-copy) - local-first CLI and GitHub Action for Japanese locale checks
 - [Locale Guard](https://github.com/Mohamed-Almarag/locale-guard) - github action that comments on PRs with missing keys or issues
+- [Lipi](https://github.com/not-krishna/lipi-skill) - claude code skill and github action to audit and localise apps for indian languages like hindi
 - [gettext](http://www.gnu.org/software/gettext) - tool for adding native language support to applications
 - [i18n-ally](https://github.com/lokalise/i18n-ally) - VS Code extension for i18n
 - [i18n-inline-editor](https://github.com/thezuck/i18n-inline-editor-vite-demo) - inline translation editor for Vite
@@ -252,4 +253,4 @@
 ### Keywords
 - translation key - element in source code which is used by i18n library to replace it with translation message
 - translation - translated text or message
-
+- translation value – element in target language which is used as translation for translation key
