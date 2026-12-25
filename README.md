@@ -139,6 +139,7 @@
 - (JS) [FormatJS CLI](https://formatjs.github.io/docs/tooling/cli/) - extract messages from project with FormatJS library
 - (JS) [ux-ui-audit](https://github.com/uxbyissa/ux-ui-audit) - browser probes that audit arabic plural agreement, numeral mixing and bidi hazards
 - (JS) [fitlocale](https://melliforge.github.io/fitlocale/) - playwright checks: truncated text, raw keys, pseudo-locales, rtl bugs
+- (JS) [rtlguard](https://github.com/mohmad-dev/rtlguard) - flags physical tailwind classes that break rtl layouts
 - (JS) [arabic-core](https://github.com/getkirnu/arabic-core) - grammatical arabic number-to-words, currency amounts in words, hijri dates, zero deps
 - (JS) [zhtw-guard](https://github.com/zzoraemon043/zhtw-guard) - flags simplified characters, mainland terms and mojibake in traditional chinese (taiwan) text
 - (JS) [Hreflang Cluster Auditor](https://github.com/edilec/hreflang-cluster-auditor) - verifies hreflang links
@@ -252,4 +253,3 @@
 ### Keywords
 - translation key - element in source code which is used by i18n library to replace it with translation message
 - translation - translated text or message
-
