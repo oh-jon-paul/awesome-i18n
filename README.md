@@ -145,6 +145,7 @@
 - (Rust) [chislo](https://github.com/rekurt/chislo) - russian number-to-words with gender, currency and date formatting
 - (Go) [go-propisyu](https://github.com/rekurt/go-propisyu) - russian number-to-words and currency formatting with grammatical declension
 - (JSON) [Hosted for world data](https://simplelocalize.io/data/) - hosted and free list of languages, countries, flags, and timezones in json
+- (CSV) [scale-word-pairs](https://github.com/faslocalize/vietnamese-translation-data) - test set for number checks: million, lakh, 万 in 50 languages to vietnamese
 
 
 ## Apps and extensions for translation management
