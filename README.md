@@ -170,7 +170,8 @@
 - [Fink](https://fink.inlang.com/) - git-based editor in the browser that connects to your repo
 - [i18n-convert](https://github.com/i18n-agent/i18n-convert) - cli that losslessly converts between i18n file formats
 - [enum-plus](https://github.com/shijistar/enum-plus) - localized labels, badges and dropdowns straight from your enums React + Vue
-
+- [Website Translator](https://chromewebstore.google.com/detail/lbkdhahlblnfljniopojjappcnbnpdok) - browser extension that translates a page in place, with both languages side by side
+- 
 - (archived) [Crow Translate](https://github.com/crow-translate/crow-translate) - lightweight desktop translator
 
 
