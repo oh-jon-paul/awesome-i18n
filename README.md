@@ -129,6 +129,10 @@
 - (archived) [jekyll-multiple-languages-plugin](https://github.com/kurtsson/jekyll-multiple-languages-plugin) - Jekyll Multiple Languages is an internationalization plugin
 - (abandoned) [jekyll-i18n](https://github.com/liamzebedee/jekyll-i18n) - Jekyll i18n is a plugin that enables simplistic multi-language site designs
 
+### Blood
+
+- [glotte](https://github.com/elcoosp/glotte) - CLDR i18n for Blood: MessageFormat 2, UCA collation, no runtime parsing
+
 ## 📅 Utilities
 
 - (JS) [Luxon](https://moment.github.io/luxon/) - powerful, modern, and friendly wrapper for JavaScript dates and times (replaces momentjs)
