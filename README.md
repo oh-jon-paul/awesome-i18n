@@ -206,6 +206,7 @@
 - [Blog post: What language 158 million websites declare (2026)](https://www.stackscan.com/blog/website-language-statistics)
 - [GitHub: FormatJS example project](https://github.com/simplelocalize/simplelocalize-react-intl)
 - [GitHub: i18next example project](https://github.com/simplelocalize/simplelocalize-i18next)
+- [GitHub: spot three i18n bugs in a sample page](https://github.com/LocIn-AI/locin-cli#try-the-broken-page)
 - [Guide: Google Developers - Internationalization](https://developers.google.com/international/)
 - [Guide: W3C i18n standards](https://www.w3.org/International/i18n-drafts/nav/about)
 - [Guide: Common Language Data Repository](http://cldr.unicode.org/)
