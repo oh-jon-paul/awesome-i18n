@@ -54,6 +54,7 @@
 - [bazi-terms](https://github.com/favkit/bazi-kit) - bilingual (zh/en) bazi & four-pillars terminology database with a translate() helper
 - [BidiLens](https://github.com/CodeinScrubs/BidiLens) - per-block rtl/ltr direction and inline isolation without rewriting source text
 - [comvi](https://github.com/comvi-io/comvi-js) - type-checked keys, plurals, html tags in translations
+- [node-error-i18n](https://github.com/dereqk/node-error-i18n) - translate Node.js error messages into 5 languages
 
 - (abandoned) [Jed](https://github.com/messageformat/Jed/) - gettext style i18n library
 - (archived) [Intl.js](https://github.com/andyearnshaw/Intl.js) - implementation of the ECMAScript Internationalization API
