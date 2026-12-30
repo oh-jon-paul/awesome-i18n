@@ -139,6 +139,7 @@
 - (JS) [FormatJS CLI](https://formatjs.github.io/docs/tooling/cli/) - extract messages from project with FormatJS library
 - (JS) [ux-ui-audit](https://github.com/uxbyissa/ux-ui-audit) - browser probes that audit arabic plural agreement, numeral mixing and bidi hazards
 - (JS) [fitlocale](https://melliforge.github.io/fitlocale/) - playwright checks: truncated text, raw keys, pseudo-locales, rtl bugs
+- (JS) [LocIn CLI](https://github.com/LocIn-AI/locin-cli) - marks clipped text, raw keys and missing rtl in screenshots
 - (JS) [arabic-core](https://github.com/getkirnu/arabic-core) - grammatical arabic number-to-words, currency amounts in words, hijri dates, zero deps
 - (JS) [zhtw-guard](https://github.com/zzoraemon043/zhtw-guard) - flags simplified characters, mainland terms and mojibake in traditional chinese (taiwan) text
 - (JS) [Hreflang Cluster Auditor](https://github.com/edilec/hreflang-cluster-auditor) - verifies hreflang links
@@ -206,7 +207,6 @@
 - [Blog post: What language 158 million websites declare (2026)](https://www.stackscan.com/blog/website-language-statistics)
 - [GitHub: FormatJS example project](https://github.com/simplelocalize/simplelocalize-react-intl)
 - [GitHub: i18next example project](https://github.com/simplelocalize/simplelocalize-i18next)
-- [GitHub: spot three i18n bugs in a sample page](https://github.com/LocIn-AI/locin-cli#try-the-broken-page)
 - [Guide: Google Developers - Internationalization](https://developers.google.com/international/)
 - [Guide: W3C i18n standards](https://www.w3.org/International/i18n-drafts/nav/about)
 - [Guide: Common Language Data Repository](http://cldr.unicode.org/)
