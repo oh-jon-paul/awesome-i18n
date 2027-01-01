@@ -172,6 +172,7 @@
 - [enum-plus](https://github.com/shijistar/enum-plus) - localized labels, badges and dropdowns straight from your enums React + Vue
 
 - (archived) [Crow Translate](https://github.com/crow-translate/crow-translate) - lightweight desktop translator
+- [FreeKitHub](https://freekithub.com/en/text/batch-translator/) - free local json i18n and srt batch translator
 
 
 ## Text translation services
